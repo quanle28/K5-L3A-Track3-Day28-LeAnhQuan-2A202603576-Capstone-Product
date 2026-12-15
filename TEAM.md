@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Lê Anh Quân (nhóm một người được ban tổ chức cho phép, theo xác nhận của học viên)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): LAQ-2A202603576
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Lê Anh Quân | 2202603576 | P1 | Kiêm P2–P5, thực hiện với hỗ trợ Codex; MSHV gốc 2A202603576, cột số bỏ chữ A theo quy định bộ kiểm |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
