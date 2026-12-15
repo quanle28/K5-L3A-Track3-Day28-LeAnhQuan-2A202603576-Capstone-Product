@@ -68,4 +68,4 @@ Dự đoán 1 đúng khoảng: v0 47.5%. Dự đoán 2 và 3 đúng: model có t
 
 ## 8. Nộp bài và ngoại lệ
 
-Ban tổ chức cho phép nhóm một người theo xác nhận của học viên. MSHV gốc 2A202603576; bộ kiểm TEAM yêu cầu chỉ số nên dùng 2202603576 và tạo cả bản phân tích tên gốc. Video dự phòng có thật ở submission/DEMO_BACKUP.mp4 (phát lại trace ngoại tuyến). Chưa tải lên dịch vụ video; submit-check gốc yêu cầu URL HTTP và ≥3 thành viên nên có thể báo chưa sẵn sàng. Không sửa bộ kiểm đóng băng để lách hai điều kiện này.
+Ban tổ chức cho phép nhóm một người theo xác nhận của học viên. MSHV gốc 2A202603576; bộ kiểm TEAM yêu cầu chỉ số nên dùng 2202603576 và tạo cả bản phân tích tên gốc. Video dự phòng có thật ở submission/DEMO_BACKUP.mp4 (phát lại trace ngoại tuyến), đã đẩy lên GitHub; link cố định trong DEMO_SCRIPT.md. submit-check gốc vẫn yêu cầu ≥3 thành viên nên báo chưa sẵn sàng ở riêng điều kiện này. Không sửa bộ kiểm đóng băng để lách ngoại lệ. Kiểm tra bổ sung: 141 test công khai + 18 test ca biên đều qua; submission/check_single_member.py xác nhận hồ sơ và video tại máy.

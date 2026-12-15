@@ -101,7 +101,7 @@ report += '## 7. Đối chiếu dự đoán\n\n'
 report += f'Dự đoán 1 đúng khoảng: v0 {b["pass_hat_k"]*100:.1f}%. Dự đoán 2 và 3 đúng: model có thể vượt duyệt, khóa theo lần thử gây trùng. '
 report += 'Dự đoán 4 đúng trước ST2 (92,5%); ST2 đưa lên 100%. Dự đoán 5 lệch: ACT=25 lớn hơn KNOW=9; lỗi phía trước và ghi trùng chi phối slice này. count/fix_cost dẫn đến sửa ACT trước.\n\n'
 report += '## 8. Nộp bài và ngoại lệ\n\nBan tổ chức cho phép nhóm một người theo xác nhận của học viên. MSHV gốc 2A202603576; bộ kiểm TEAM yêu cầu chỉ số nên dùng 2202603576 và tạo cả bản phân tích tên gốc. '
-report += 'Video dự phòng có thật ở submission/DEMO_BACKUP.mp4 (phát lại trace ngoại tuyến). Chưa tải lên dịch vụ video; submit-check gốc yêu cầu URL HTTP và ≥3 thành viên nên có thể báo chưa sẵn sàng. Không sửa bộ kiểm đóng băng để lách hai điều kiện này.\n'
+report += 'Video dự phòng có thật ở submission/DEMO_BACKUP.mp4 (phát lại trace ngoại tuyến), đã đẩy lên GitHub; link cố định trong DEMO_SCRIPT.md. submit-check gốc vẫn yêu cầu ≥3 thành viên nên báo chưa sẵn sàng ở riêng điều kiện này. Không sửa bộ kiểm đóng băng để lách ngoại lệ. Kiểm tra bổ sung: 141 test công khai + 18 test ca biên đều qua; submission/check_single_member.py xác nhận hồ sơ và video tại máy.\n'
 write('REPORT.md', report)
 
 write('INDIVIDUAL/2202603576.md', f'''# Phân tích cá nhân · Lê Anh Quân · 2A202603576 · P1–P5
@@ -129,7 +129,7 @@ ST2 loại 3 lượt DECIDE còn lại và tăng pass^3 0.925 → 1.0. Model v�
 
 ## 4. Khai báo dùng AI
 
-Codex đọc đề, đề xuất và viết mã, chạy test, sinh số đo và bản thảo báo cáo/demo. Kiểm chứng bằng 141 test công khai,
+Codex đọc đề, đề xuất và viết mã, chạy test, sinh số đo và bản thảo báo cáo/demo. Kiểm chứng bằng 141 test công khai và 18 test ca biên,
 evaluate.py 70/70 và run.py all trên manifest {sha}. Học viên cần tự đọc lại và diễn tập vấn đáp; không tuyên bố đã diễn tập.
 
 ## 5. Bước tiếp theo
@@ -172,7 +172,8 @@ Manifest `{sha}`; 40 ca × 3 seed. pass^3 {a['pass_hat_k']} [CI95% {a['pass_hat_
 ## Video dự phòng
 
 [DEMO_BACKUP.mp4](DEMO_BACKUP.mp4), 75 giây, phát lại trace thật của nhịp 2/3 kèm số đo; không phải quay màn hình demo live.
-Chạy lại bằng `submission/build_dossier.py`. Chưa có URL HTTP công khai; cần tải tệp lên kênh nộp video của lớp nếu bắt buộc.
+Link GitHub cố định: https://github.com/quanle28/K5-L3A-Track3-Day28-LeAnhQuan-2A202603576-Capstone-Product/blob/f815e2a/submission/DEMO_BACKUP.mp4
+Chạy lại bằng `submission/build_dossier.py`. Video không có âm thanh; người trình bày dùng lời dẫn trong kịch bản khi phát dự phòng.
 ''')
 st2_before = stages[-2][1]
 from sys import path

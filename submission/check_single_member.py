@@ -27,4 +27,4 @@ probe = subprocess.run(['ffprobe','-v','error','-show_entries','format=duration'
 duration = float(json.loads(probe.stdout)['format']['duration'])
 assert 0 < duration <= 360
 print(f'PASS: frozen manifest, pipeline, READY, completed documents, local video {duration:.1f}s.')
-print('One-person exception: confirmed by learner. Hosted video URL: not supplied.')
+print('One-person exception: confirmed by learner. Video is committed to GitHub; see DEMO_SCRIPT.md.')
